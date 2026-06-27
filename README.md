@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/PalnatiNiranjan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Niranjan+%F0%9F%91%8B;Full+Stack+Dev+%7C+React+%2B+Django;Learning+Java+%26+Spring+Boot+%E2%98%95;Building+real+projects+every+day+%F0%9F%94%A5;Open+Source+Enthusiast+%F0%9F%8C%9F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Niranjan+%F0%9F%91%8B;Full+Stack+Dev+%7C+React+%2B+Django;Learning+Java+%26+Spring+Boot+%E2%98%95;Python+Developer+%F0%9F+%90+%8D;Building+real+projects+every+day+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -28,11 +28,12 @@
 
 - 🔭 Currently building **Full Stack Projects**
 - 🌱 Learning **Java & Spring Boot** right now
+- 🐍 Also growing my **Python** skills
 - 💡 I know **React, Django, HTML/CSS/JS**
 - 🗄️ Working with **SQL databases**
 - 🚀 Deploying with **Vercel & Netlify**
 - 🛠️ Tools I love: **VS Code, Cursor, Git**
-- 💬 Ask me about **React, Django, Web Dev**
+- 💬 Ask me about **React, Django, Python, Web Dev**
 - ⚡ Fun fact: **I turn ideas into real products!**
 
 <br/><br/><br/>
@@ -50,7 +51,8 @@ public class PalnatiNiranjan extends Developer {
     private final boolean openToWork = true;
 
     private String[] frontend = {"HTML5", "CSS3", "JavaScript", "React ⚛️"};
-    private String[] backend  = {"Django 🐍", "Spring Boot 🌱 (learning)"};
+    private String[] backend  = {"Django 🐍", "Python", "Spring Boot 🌱 (learning)"};
+    private String[] languages = {"Python 🐍", "Java ☕", "JavaScript"};
     private String[] database = {"SQL 🗄️"};
     private String[] tools    = {"VS Code", "Cursor", "Git", "GitHub"};
     private String[] deploy   = {"Vercel", "Netlify"};
@@ -74,10 +76,11 @@ public class PalnatiNiranjan extends Developer {
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
-### ⚙️ Backend
+### ⚙️ Backend & Languages
+![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### 🗄️ Database & Tools
 ![MySQL](https://img.shields.io/badge/SQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
@@ -123,9 +126,9 @@ public class PalnatiNiranjan extends Developer {
 ```
 ☕  Java              ██████░░░░░░░░  Growing strong!
 🌱  Spring Boot       ████░░░░░░░░░░  Just started!
+🐍  Python            ████████░░░░░░  Getting better!
 ⚛️   React             ████████████░░  Almost mastered!
-🐍  Django            ██████████░░░░  Very comfortable
-🌐  JavaScript        ████████░░░░░░  Solid basics
+🌐  Django            ██████████░░░░  Very comfortable
 🗄️   SQL               ████████████░░  Very comfortable
 ```
 
@@ -139,30 +142,15 @@ public class PalnatiNiranjan extends Developer {
 
 ---
 
-## 🎯 2025 Goals
-
-| Goal | Status |
-|------|--------|
-| 🟡 Master Java & Spring Boot | In Progress |
-| 🟡 Build 5 Full Stack Projects | In Progress |
-| ⬜ Contribute to Open Source | Upcoming |
-| ⬜ Get 100 GitHub Followers | Upcoming |
-| 🟡 Deploy 3 Live Apps | In Progress |
-| ⬜ Land First Dev Job | Target |
-
----
-
 <div align="center">
 
-### 🤝 Let's Connect & Build Together!
+### 🤝 Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-PalnatiNiranjan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PalnatiNiranjan)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Work-58a6ff?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/PalnatiNiranjan)
 
 <br/>
 
-**⭐ If you like my work, consider starring my repos! It motivates me a lot 😊**
+**⭐ Star my repos if you find them useful — it keeps me motivated! 😊**
 
 <br/>
 
